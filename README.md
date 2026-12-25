@@ -7,6 +7,8 @@ PC に挿すと、Python から ESP-NOW の機器を探したり、送ったり�
 
 アダプタは相手のことを何も知らない作りです。USB シリアルの 1 行が ESP-NOW の 1 パケットで、中身は 16 進の文字です。誰に何を送るかは PC 側で決めます。
 
+このアダプタで PC から動かしているロボットの例: [Servo360 Rover](https://github.com/kinose/servo360-rover)(360° サーボの 2 輪ローバー。カメラの映像も PC で見られます)
+
 ## 用意するもの
 
 - M5Stack AtomS3U
