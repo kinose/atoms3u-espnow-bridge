@@ -10,6 +10,8 @@ PC に挿すと、Python から ESP-NOW の機器を探したり、送ったり�
 ## 用意するもの
 
 - M5Stack AtomS3U
+  - 販売: [スイッチサイエンス](https://www.switch-science.com/products/9124)
+  - ドキュメント: [M5Stack 公式](https://docs.m5stack.com/ja/core/AtomS3U)
 - PC(手元は Windows 11。Linux でも動きました)
 - VS Code と、拡張機能の PlatformIO IDE
 - Python 3(手元は 3.11)と pyserial(手元は 3.5)
